@@ -1,0 +1,66 @@
+Five Best Prompts – AI Scratch (Handwritten Digit Recognition)
+Project: Handwritten Digit Recognition using Streamlit and MLPClassifier
+
+Below are five examples showing how improving prompts can make AI-generated code more accurate, user-friendly, and reliable.
+1. Build a handwritten digit recognition application
+Original weak prompt:
+"Create a digit recognition app using Python."
+
+Improved prompt:
+"Act as a Python and Machine Learning developer. Create a beginner-friendly handwritten digit recognition application using Streamlit and Scikit-learn's load_digits dataset. Train an MLPClassifier and allow users to select a test image using a slider. Display the digit image, predicted digit, and actual digit."
+
+Measured result:
+- Successfully created the Streamlit application.
+- Model trained on 1,500 samples.
+- Remaining 296 samples used for testing.
+2. Improve model accuracy
+Original weak prompt:
+"Make my model accurate."
+
+Improved prompt:
+"Improve the handwritten digit classification model using an MLPClassifier. Use appropriate training and testing data, configure the maximum iterations to 1000, and calculate test accuracy using the test dataset. Display accuracy as a percentage in Streamlit."
+
+Measured result:
+- Model training completed successfully.
+- Test accuracy displayed using st.metric().
+- Accuracy can be evaluated on unseen test samples.
+3. Display handwritten digit images
+Original weak prompt:
+"Show the digit image."
+
+Improved prompt:
+"Use Streamlit to display an individual handwritten digit from the Scikit-learn digits dataset. Reshape each 64-feature sample into an 8×8 image and display it with a width of 200 pixels."
+
+Measured result:
+- Successfully displayed 8×8 digit images.
+- Slider allows users to select different test samples.
+4. Show AI prediction and actual output
+Original weak prompt:
+"Show the prediction."
+
+Improved prompt:
+"Use the trained MLPClassifier to predict the selected handwritten digit. Display both the AI-predicted digit and the actual dataset label using a clear Streamlit success message so users can compare the results."
+
+Measured result:
+- AI predictions displayed successfully.
+- Actual labels displayed alongside predictions.
+- Users can compare predicted and actual digits.
+5. Create a complete beginner-friendly Streamlit application
+Original weak prompt:
+"Give me complete code for digit recognition."
+
+Improved prompt:
+"Write complete, executable Python code for a handwritten digit recognition application using Streamlit and Scikit-learn. Include dataset loading, model training, accuracy calculation, an interactive slider, image visualization, and prediction output. Keep the code simple, explain each section, and ensure it can run locally."
+
+Measured result:
+- Complete application implemented in one Python file.
+- Streamlit interface ran successfully.
+- Integrated machine learning, image display, and prediction functionality.
+Overall Learning Outcome
+Through these five prompt improvements, I learned:
+1. How to write clear and specific AI prompts.
+2. How to use AI to generate machine learning code.
+3. How to train and evaluate an MLPClassifier.
+4. How to integrate Scikit-learn with Streamlit.
+5. How to improve AI responses by providing technical requirements and expected outputs.
+Key learning: Better prompts produce more relevant and structured code, but testing and validating the generated output is still essential.
