@@ -1,0 +1,13 @@
+Customer Feedback Summarizer
+
+Before Prompt:
+
+"Summarize the student feedback and tell me what students think about the course."
+
+Improved Prompt:
+
+"Analyze the uploaded student feedback data. Identify the main positive comments, common problems, and areas that need improvement. Group the comments into themes such as teaching clarity, course pace, examples, and assessments. Provide exactly 3 strengths, 3 issues, and 2 practical action points. Use simple language and support the findings with relevant student comments."
+
+Improvement: The improved prompt gives clear instructions, specifies categories, and defines the exact output format.
+
+Score: Before – 2/5 | After – 5/5
