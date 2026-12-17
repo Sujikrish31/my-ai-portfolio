@@ -33,15 +33,18 @@ ABUSIVE_WORDS = {
 
 
 # Get Groq API key
+
 def get_api_key():
     try:
         key = st.secrets.get("GROQ_API_KEY", "")
-        if key:
-            return key
+        if key and key.strip():
+            return key.strip()
     except Exception:
         pass
 
-    return os.getenv("GROQ_API_KEY", "")
+    key = os.getenv("GROQ_API_KEY", "")
+    return key.strip() if key else ""
+
 
 
 # Basic student-name redaction
