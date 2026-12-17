@@ -1,0 +1,13 @@
+ Image Classifier
+
+Before Prompt:
+
+"Classify this image."
+
+Improved Prompt:
+
+"Analyze the uploaded image and identify the main object present in it. Classify the image into the most suitable category. Provide the predicted label and a short explanation of the visible features that support the prediction. If the image is unclear or the object cannot be identified confidently, mention that instead of guessing."
+
+Improvement: The improved prompt clearly explains the classification task and requests a label with a short explanation.
+
+Score: Before – 1/5 | After – 5/5
