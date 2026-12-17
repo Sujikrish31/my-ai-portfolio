@@ -1,3 +1,52 @@
+# Generative AI Module
+
+**STUDENT NAME:** SUJITHA K
+
+**COURSE:** GENERATIVE AI MODULE
+
+## 1. Overall Learning Outcomes
+
+Through the Generative AI module, I gained practical knowledge of Python programming, Generative AI, prompt engineering, API integration, chatbot development, and Streamlit application development. I learned how to build AI-powered applications that solve real-world problems by combining traditional programming with Generative AI.
+
+## 2. Projects Completed and Skills Learned
+
+| Project | Key Skills Learned |
+|---|---|
+| **Customer Feedback Summary** | Python, Pandas, Groq API integration, prompt engineering, feedback analysis, AI summarization, data validation and Markdown report generation. |
+| **Bank Support Bot** | Conversational AI, chatbot development, prompt engineering, customer query handling and automated responses. |
+| **Image Classifier** | Image uploading, image recognition, image understanding, vision AI integration and image classification concepts. |
+| **E-Commerce Bot** | AI chatbot development, system prompts, shopping-related query handling, product information and customer support. |
+| **AI Scratch** | Machine learning fundamentals, handwritten digit recognition, model training, prediction and accuracy evaluation. |
+
+## 3. Technical Skills Acquired
+
+- **Python Programming:** Writing functions, handling data, using conditions, loops and developing applications.
+- **Generative AI:** Understanding Large Language Models (LLMs) and developing AI-powered applications.
+- **Prompt Engineering:** Creating effective prompts and system instructions to generate relevant responses.
+- **API Integration:** Connecting applications with AI services and handling API responses.
+- **Streamlit:** Developing interactive and user-friendly web applications.
+- **Pandas:** Data processing, calculations, dataset handling and CSV operations.
+- **Chatbot Development:** Building conversational applications for banking and e-commerce customer support.
+- **Image Recognition:** Understanding image-based AI applications and classification techniques.
+- **Machine Learning:** Understanding model training, predictions and performance evaluation.
+- **Error Handling:** Identifying and resolving API, programming and application errors.
+- **GitHub:** Uploading, organizing and managing project source code.
+
+## 4. Challenges and Learning
+
+During these projects, I faced challenges such as API errors, unavailable AI models, package installation issues, incorrect API request formats and difficulties in generating accurate AI responses.
+
+I learned to debug errors, select suitable AI models, improve prompts, validate AI-generated outputs, manage API keys securely and test applications before submission.
+
+One important lesson was that AI should not be used for every task. For example, Python and Pandas can perform accurate data calculations in the Customer Feedback Summary project, while Generative AI helps identify feedback themes and generate meaningful summaries.
+
+## 5. Overall Reflection
+
+The Generative AI module helped me move from understanding AI concepts to developing practical AI-powered applications. Through these projects, I gained experience in building chatbots, working with image-based AI, integrating APIs, processing datasets and exploring machine learning concepts.
+
+I also learned that successful AI application development requires a combination of programming knowledge, problem-solving skills, prompt engineering, testing and responsible AI usage.
+
+**My biggest takeaway:** I learned how to combine traditional programming with Generative AI to develop useful, interactive and real-world applications. Going forward, I aim to improve my knowledge of advanced AI models, Retrieval-Augmented Generation (RAG), Agentic AI and AI application deployment.
 1. Project goal
    
 The Course Feedback Summarizer is a Generative AI application that analyzes student feedback and generates meaningful summaries to help faculty improve teaching quality.
